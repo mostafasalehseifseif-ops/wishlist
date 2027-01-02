@@ -40,6 +40,13 @@ input,textarea{display:block;width:100%;border:0;border-radius:10px;padding:10px
 #me,#sbtn{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));width:44px;height:44px;z-index:2}
 #me{left:14px}#me svg{width:100%}#sbtn{right:14px;border-radius:50%;background:#fff6e8;color:#3d0310;display:grid;place-items:center;padding:0}
 #q{position:absolute;z-index:2;top:calc(66px + env(safe-area-inset-top,0px));left:14px;right:14px;width:auto}
+
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+#bg{height:100%}
+main{position:fixed;inset:0;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+main>*{flex-shrink:0}
+#list{align-content:start;min-height:calc(100vh - 200px)}
+.love{margin:0}
 </style>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
